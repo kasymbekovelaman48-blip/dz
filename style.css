@@ -1,0 +1,21 @@
+body {
+  background-color: cadetblue;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: auto;
+}
+
+button {
+  border-radius: 10px;
+  font-size: 30px;
+  border: none;
+  border: dashed;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  width: 20%;
+}
